@@ -2,6 +2,7 @@
 
 A robust REST API Automation Framework built using Java, Rest Assured, TestNG, and Maven following industry-standard design patterns and best practices.
 
+
 This framework supports:
 
 * User Authentication APIs
